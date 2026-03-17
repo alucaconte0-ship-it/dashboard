@@ -107,7 +107,7 @@ with st.sidebar:
         """
         <div style='padding: 12px 0 20px 0;'>
             <div style='font-size:22px; font-weight:800; color:#f0f6ff; letter-spacing:-0.5px;'>📈 Market Dashboard</div>
-            <div style='font-size:11px; color:#4a6fa5; letter-spacing:2px; text-transform:uppercase; margin-top:3px;'>Powered by Polygon.io</div>
+            <div style='font-size:11px; color:#4a6fa5; letter-spacing:2px; text-transform:uppercase; margin-top:3px;'>Powered by Massive Market Data</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -117,7 +117,7 @@ with st.sidebar:
         "Polygon API Key",
         type="password",
         placeholder="Paste your API key…",
-        help="Get a free key at polygon.io",
+        help="Get a free key at massive.com",
     )
 
     st.markdown("---")
@@ -145,7 +145,7 @@ with st.sidebar:
         """
         <div style='font-size:11px; color:#4a6fa5; line-height:1.7;'>
         <b style='color:#7fa5d8;'>How to use</b><br>
-        1. Enter your <a href='https://polygon.io' target='_blank' style='color:#3b82f6;'>polygon.io</a> API key above<br>
+        1. Enter your <a href='https://massive.com' target='_blank' style='color:#3b82f6;'>massive.com</a> API key above<br>
         2. Type any US stock ticker<br>
         3. Explore real-time price data, charts, and company details<br><br>
         Free tier supports 5 API calls/min.
@@ -165,7 +165,7 @@ if not api_key:
             <div style='font-size:64px; margin-bottom:16px;'>🔑</div>
             <div style='font-size:32px; font-weight:800; color:#f0f6ff; letter-spacing:-1px;'>Enter your API Key</div>
             <div style='font-size:15px; color:#4a6fa5; margin-top:8px; max-width:400px; line-height:1.6;'>
-                Paste your <a href='https://polygon.io' target='_blank' style='color:#3b82f6;'>polygon.io</a> API key 
+                Paste your <a href='https://massive.com' target='_blank' style='color:#3b82f6;'>massive.com</a> API key
                 in the sidebar to start exploring real-time market data.
             </div>
         </div>
@@ -341,7 +341,7 @@ st.markdown(
     """
     <div style='text-align:center; color:#1e2d4a; font-size:11px; letter-spacing:1px;
                 text-transform:uppercase; margin-top:40px; padding-top:16px; border-top:1px solid #1e2d4a;'>
-    Market data provided by Polygon.io · Not financial advice
+    Market data provided by Massive Market Data · Not financial advice
     </div>
     """,
     unsafe_allow_html=True,

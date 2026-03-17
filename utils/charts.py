@@ -1,5 +1,4 @@
 import plotly.graph_objects as go
-import plotly.express as px
 import pandas as pd
 import streamlit as st
 
@@ -47,7 +46,7 @@ def render_price_chart(df: pd.DataFrame, ticker: str, chart_type: str):
         ))
 
     fig.update_layout(**_LAYOUT_BASE, height=420)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 def render_volume_chart(df: pd.DataFrame, ticker: str):
@@ -57,7 +56,7 @@ def render_volume_chart(df: pd.DataFrame, ticker: str):
         marker_color=colors, name="Volume",
     ))
     fig.update_layout(**_LAYOUT_BASE, height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 def render_returns_chart(df: pd.DataFrame, ticker: str):
@@ -68,7 +67,9 @@ def render_returns_chart(df: pd.DataFrame, ticker: str):
         x=df["date"], y=df["return"],
         marker_color=colors, name="Daily Return %",
     ))
-    fig.update_layout(**_LAYOUT_BASE, height=320,
-                      yaxis=dict(gridcolor=_GRID, showgrid=True, zeroline=True,
-                                 zerolinecolor=_GRID, ticksuffix="%"))
-    st.plotly_chart(fig, use_container_width=True)
+    layout = {**_LAYOUT_BASE, "height": 320, "yaxis": dict(
+        gridcolor=_GRID, showgrid=True, zeroline=True,
+        zerolinecolor=_GRID, ticksuffix="%",
+    )}
+    fig.update_layout(**layout)
+    st.plotly_chart(fig, width="stretch")

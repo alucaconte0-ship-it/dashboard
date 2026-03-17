@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 
 
 class PolygonClient:
-    BASE_URL = "https://api.polygon.io"
+    BASE_URL = "https://api.massive.com"
 
     def __init__(self, api_key: str):
         self.api_key = api_key
